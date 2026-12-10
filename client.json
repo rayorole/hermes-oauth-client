@@ -1,7 +1,7 @@
 {
-  "client_id": "https://rayorole.github.io/hermes-oauth-client/client.json",
+  "client_id": "https://ray.orole.be/hermes-oauth-client/client.json",
   "client_name": "Hermes Agent (Ray)",
-  "client_uri": "https://rayorole.github.io",
+  "client_uri": "https://ray.orole.be",
   "application_type": "native",
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
